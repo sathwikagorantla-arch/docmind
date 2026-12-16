@@ -4,7 +4,7 @@ A Streamlit app that lets you ask questions about your PDFs and get answers with
 page-level sources, and also checks how well a resume matches a job description.
 Built with Python, Streamlit and the Google Gemini API.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://docmind-sathwika.streamlit.app/
 
 ## Features
 - **Chat with several PDFs at once**, with follow-up questions that remember the conversation
